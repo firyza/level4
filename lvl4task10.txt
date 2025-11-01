@@ -1,0 +1,29 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    double result, num;
+    char op;
+
+    cout << "Ilk ededi daxil edin: ";
+    cin >> result; 
+
+    while (true) {
+        cout << "Emeliyyat (+ - * /) ve eded daxil edin (cixmaq ucun q yazin): ";
+        cin >> op;
+        if (op == 'q') break;  
+        cin >> num;
+
+        if (op == '+') result += num;
+        else if (op == '-') result -= num;
+        else if (op == '*') result *= num;
+        else if (op == '/') result /= num;
+        else cout << "Sehv emeliyyat!" << endl;
+
+        cout << "Netice: " << result << endl;
+    }
+
+    cout << "Son netice: " << result << endl;
+}
+
+

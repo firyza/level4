@@ -1,0 +1,26 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int N, x;
+    cin >> N;
+
+    cin >> x;
+    int max = x, min = x, sum = x;
+    int count = 1;
+
+    while (count < N) {
+        cin >> x;
+        if (x > max) max = x;
+        if (x < min) min = x;
+        sum += x;
+        count++;
+    }
+
+    double avg = sum * 1.0 / N;
+
+    cout << "En boyuk: " << max << "\n";
+    cout << "En kicik: " << min << "\n";
+    cout << "Ortalama: " << avg << "\n";
+}
+
